@@ -1,0 +1,15 @@
+date,description,category,amount,type
+2026-05-01,Salary Credit,Income,75000,credit
+2026-05-02,Grocery Store,Food,3500,debit
+2026-05-03,Electric Bill,Utilities,1200,debit
+2026-05-05,Restaurant,Food,850,debit
+2026-05-07,Fuel Station,Transportation,2500,debit
+2026-05-08,Online Shopping,Shopping,4200,debit
+2026-05-10,Freelance Payment,Income,15000,credit
+2026-05-12,Internet Bill,Utilities,999,debit
+2026-05-14,Medical Store,Healthcare,1500,debit
+2026-05-15,Movie Tickets,Entertainment,600,debit
+2026-05-16,Gym Membership,Health,2000,debit
+2026-05-17,Coffee Shop,Food,450,debit
+2026-05-18,Book Store,Education,1200,debit
+2026-05-19,ATM Withdrawal,Cash,5000,debit

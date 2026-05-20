@@ -1,0 +1,4 @@
+loan_type,bank,principal_amount,interest_rate,emi,tenure_months,remaining_months,remaining_amount
+Home Loan,HDFC Bank,5000000,8.5,43391,240,180,3750000
+Car Loan,ICICI Bank,800000,9.0,16578,60,36,480000
+Personal Loan,SBI,200000,11.5,4389,48,24,96000
